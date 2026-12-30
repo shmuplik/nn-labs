@@ -1,0 +1,4 @@
+# Лабораторная 3: numpy, scikit-learn, matplotlib. Работает оффлайн на CPU; PyTorch не нужен.
+numpy==2.2.6
+scikit-learn==1.7.2
+matplotlib==3.10.9

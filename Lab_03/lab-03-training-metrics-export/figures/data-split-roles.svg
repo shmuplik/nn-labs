@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" font-family="sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555555"/></marker></defs>
+<rect x="0" y="0" width="880" height="370" fill="#FFFFFF"/>
+<text x="440.0" y="32.0" font-size="18" text-anchor="middle" fill="#222222" font-weight="bold">Разбиение данных: обучение, выбор модели и итоговая оценка</text>
+<rect x="40.0" y="70.0" width="559.6" height="64.0" rx="4" fill="#9FC5E8" stroke="#3D6E9E" stroke-width="1.5"/>
+<rect x="599.6" y="70.0" width="240.4" height="64.0" rx="4" fill="#F6B26B" stroke="#B45F06" stroke-width="1.5"/>
+<text x="319.8" y="100.0" font-size="17" text-anchor="middle" fill="#222222" font-weight="bold">train · 398 объектов (70 %)</text>
+<text x="319.8" y="122.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="normal">доля класса 1: 0.628</text>
+<text x="719.8" y="100.0" font-size="17" text-anchor="middle" fill="#222222" font-weight="bold">val · 171 (30 %)</text>
+<text x="719.8" y="122.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="normal">доля класса 1: 0.626</text>
+<text x="440.0" y="60.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="normal">breast_cancer: 569 опухолей, 30 признаков</text>
+<text x="40.0" y="168.0" font-size="15" text-anchor="start" fill="#3D6E9E" font-weight="bold">Алгоритм обучения подбирает параметры:</text>
+<text x="40.0" y="190.0" font-size="14" text-anchor="start" fill="#222222" font-weight="normal">веса логистической регрессии, вопросы и пороги в узлах дерева.</text>
+<text x="40.0" y="210.0" font-size="14" text-anchor="start" fill="#222222" font-weight="normal">StandardScaler.fit: только по train;</text>
+<text x="40.0" y="230.0" font-size="14" text-anchor="start" fill="#222222" font-weight="normal">одинаковый transform для train и val.</text>
+<text x="611.6" y="168.0" font-size="15" text-anchor="start" fill="#B45F06" font-weight="bold">Сравниваем варианты:</text>
+<text x="611.6" y="190.0" font-size="14" text-anchor="start" fill="#222222" font-weight="normal">варианты сложности модели,</text>
+<text x="611.6" y="210.0" font-size="14" text-anchor="start" fill="#222222" font-weight="normal">сопоставляем их качество</text>
+<text x="611.6" y="230.0" font-size="14" text-anchor="start" fill="#222222" font-weight="normal">по метрикам на val.</text>
+<rect x="40.0" y="252.0" width="800.0" height="64.0" rx="6" fill="#F3F4F6" stroke="#8A9099" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="56.0" y="278.0" font-size="14" text-anchor="start" fill="#666666" font-weight="bold">test — тестовая выборка: итоговая оценка после выбора модели.</text>
+<text x="56.0" y="300.0" font-size="14" text-anchor="start" fill="#666666" font-weight="normal">В этой работе test нет: независимую итоговую оценку не получаем.</text>
+<text x="440.0" y="358.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">stratify=y: доли классов в train и val близки</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555555"/></marker></defs>
+<rect x="0" y="0" width="880" height="470" fill="#FFFFFF"/>
+<text x="440.0" y="32.0" font-size="18" text-anchor="middle" fill="#222222" font-weight="bold">Матрица ошибок и формулы метрик</text>
+<text x="375.0" y="64.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="normal">ответ модели</text>
+<text x="270.0" y="94.0" font-size="15" text-anchor="middle" fill="#222222" font-weight="bold">предсказано 0</text>
+<text x="480.0" y="94.0" font-size="15" text-anchor="middle" fill="#222222" font-weight="bold">предсказано 1</text>
+<text x="154.0" y="170.0" font-size="15" text-anchor="end" fill="#222222" font-weight="bold">класс 0</text>
+<text x="154.0" y="290.0" font-size="15" text-anchor="end" fill="#222222" font-weight="bold">класс 1</text>
+<rect x="170.0" y="110.0" width="200.0" height="110.0" rx="6" fill="#D9EAD3" stroke="#6AA84F" stroke-width="1.5"/>
+<text x="270.0" y="158.0" font-size="26" text-anchor="middle" fill="#222222" font-weight="bold">TN</text>
+<text x="270.0" y="190.0" font-size="14" text-anchor="middle" fill="#222222" font-weight="normal">верный ответ: класс 0</text>
+<rect x="380.0" y="110.0" width="200.0" height="110.0" rx="6" fill="#FCE5CD" stroke="#B45F06" stroke-width="1.5"/>
+<text x="480.0" y="158.0" font-size="26" text-anchor="middle" fill="#222222" font-weight="bold">FP</text>
+<text x="480.0" y="190.0" font-size="14" text-anchor="middle" fill="#222222" font-weight="normal">ошибочный ответ: класс 1</text>
+<rect x="170.0" y="230.0" width="200.0" height="110.0" rx="6" fill="#FCE5CD" stroke="#B45F06" stroke-width="1.5"/>
+<text x="270.0" y="278.0" font-size="26" text-anchor="middle" fill="#222222" font-weight="bold">FN</text>
+<text x="270.0" y="310.0" font-size="14" text-anchor="middle" fill="#222222" font-weight="normal">пропуск класса 1</text>
+<rect x="380.0" y="230.0" width="200.0" height="110.0" rx="6" fill="#D9EAD3" stroke="#6AA84F" stroke-width="1.5"/>
+<text x="480.0" y="278.0" font-size="26" text-anchor="middle" fill="#222222" font-weight="bold">TP</text>
+<text x="480.0" y="310.0" font-size="14" text-anchor="middle" fill="#222222" font-weight="normal">верный ответ: класс 1</text>
+<rect x="373.0" y="103.0" width="214.0" height="244.0" rx="10" fill="none" stroke="#3D6E9E" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="610.0" y="140.0" font-size="15" text-anchor="start" fill="#3D6E9E" font-weight="bold" font-family="DejaVu Sans Mono, Menlo, monospace">precision = TP / (TP + FP)</text>
+<text x="610.0" y="162.0" font-size="13" text-anchor="start" fill="#666666" font-weight="normal">точность: среди предсказаний класса 1</text>
+<text x="610.0" y="180.0" font-size="13" text-anchor="start" fill="#666666" font-weight="normal">доля объектов истинного класса 1</text>
+<rect x="163.0" y="223.0" width="424.0" height="124.0" rx="10" fill="none" stroke="#B45F06" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="610.0" y="280.0" font-size="15" text-anchor="start" fill="#B45F06" font-weight="bold" font-family="DejaVu Sans Mono, Menlo, monospace">recall = TP / (TP + FN)</text>
+<text x="610.0" y="302.0" font-size="13" text-anchor="start" fill="#666666" font-weight="normal">полнота: среди объектов класса 1</text>
+<text x="610.0" y="320.0" font-size="13" text-anchor="start" fill="#666666" font-weight="normal">доля обнаруженных моделью</text>
+<text x="375.0" y="392.0" font-size="15" text-anchor="middle" fill="#222222" font-weight="bold">accuracy = (TN + TP) / N — доля правильных ответов</text>
+<text x="375.0" y="416.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="normal">F1 = 2·P·R / (P + R) — гармоническое среднее precision и recall</text>
+<text x="440.0" y="456.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">в scikit-learn: confusion_matrix(y_true, y_pred) = [[TN, FP], [FN, TP]]</text>
+</svg>
